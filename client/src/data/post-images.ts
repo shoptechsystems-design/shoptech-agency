@@ -2,6 +2,14 @@
 // optimised, self-hosted copies to public/blog/<slug>-{400,800,1280}.webp (+ -og.jpg for social sharing), so pages
 // never wait on a third-party image server.
 const IMAGES: Record<string, { id: string; alt: string }> = {
+  "model-context-protocol-mcp-explained-for-business": { id: "1518770660439-4636190af475", alt: "Close-up of a circuit board with many connected components" },
+  "rag-retrieval-augmented-generation-for-business-documents": { id: "1434626881859-194d67b2b86f", alt: "Hands reviewing printed charts and documents next to a tablet" },
+  "how-to-control-llm-and-ai-api-costs": { id: "1504639725590-34d0984388bd", alt: "Developer monitors showing code and data panels" },
+  "ai-use-policy-for-small-business-teams": { id: "1542744173-8e7e53415bb0", alt: "Team meeting in a conference room with a presenter at the screen" },
+  "non-human-identities-service-accounts-and-ai-agents": { id: "1555066931-4365d14bab8c", alt: "Laptop screen showing code in a dark editor" },
+  "software-supply-chain-security-and-sboms-for-small-teams": { id: "1581091226825-a6a2a5aee158", alt: "Engineer working on a laptop beside automated hardware" },
+  "post-quantum-cryptography-what-small-businesses-should-do": { id: "1633265486064-086b219458ec", alt: "Brass combination padlock resting on a keyboard and bank card" },
+  "eu-ai-act-guide-for-small-businesses-using-ai": { id: "1556761175-5973dc0f32e7", alt: "Presenter speaking to a seated team in a bright loft office" },
   "what-to-include-in-a-software-requirements-document": { id: "1484480974693-6ca0a78fb36b", alt: "Hand ticking items off a handwritten checklist in a notebook" },
   "mvp-development-launch-without-overbuilding": { id: "1581291518857-4e27b48ff24e", alt: "Hand sketching an app wireframe on paper" },
   "website-accessibility-basics-for-business-owners": { id: "1515378791036-0648a3ef77b2", alt: "Person working at a laptop on a website" },
