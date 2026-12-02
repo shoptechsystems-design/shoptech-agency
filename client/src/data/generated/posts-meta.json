@@ -1,5 +1,53 @@
 [
   {
+    "slug": "technical-debt-explained-for-business-owners",
+    "title": "Technical Debt Explained for Business Owners",
+    "description": "What technical debt is, why it builds up, how to spot it from outside the code, and how to decide which parts to pay down, defer or leave alone.",
+    "date": "2026-12-02",
+    "category": "Software Development",
+    "readMins": 8
+  },
+  {
+    "slug": "software-support-agreements-and-slas",
+    "title": "Software Support and SLAs: What to Agree Before Signing",
+    "description": "What to settle in a software support agreement: severity levels, response and fix targets, coverage hours, exclusions, backups and exit terms.",
+    "date": "2026-12-02",
+    "category": "Business Strategy",
+    "readMins": 7
+  },
+  {
+    "slug": "sql-vs-nosql-choosing-a-database",
+    "title": "SQL vs NoSQL: Choosing a Database for Your Business App",
+    "description": "A plain-English comparison of SQL and NoSQL databases, with decision criteria, a worked example and the questions to ask your developers.",
+    "date": "2026-12-02",
+    "category": "Software Development",
+    "readMins": 8
+  },
+  {
+    "slug": "webhooks-explained-reliable-integrations",
+    "title": "Webhooks Explained: Building Reliable Integrations",
+    "description": "How webhooks work, why messages go missing or arrive twice, and the safeguards that keep payments, orders and records in step between systems.",
+    "date": "2026-12-02",
+    "category": "Software Development",
+    "readMins": 7
+  },
+  {
+    "slug": "role-based-access-control-for-business-software",
+    "title": "Role-Based Access Control for Business Software",
+    "description": "How to design roles and permissions that match real jobs, apply least privilege, handle exceptions and review access before it becomes a risk.",
+    "date": "2026-12-02",
+    "category": "Security",
+    "readMins": 7
+  },
+  {
+    "slug": "user-acceptance-testing-checklist-before-launch",
+    "title": "User Acceptance Testing: A Checklist Before You Launch",
+    "description": "Run user acceptance testing with confidence: who should test, how to write scenarios, how to triage findings and when to say go or no-go.",
+    "date": "2026-12-02",
+    "category": "Software Development",
+    "readMins": 7
+  },
+  {
     "slug": "model-context-protocol-mcp-explained-for-business",
     "title": "Model Context Protocol (MCP) Explained for Business",
     "description": "What the Model Context Protocol is, how it connects AI assistants to your tools and data, and how to adopt it safely without handing over the keys.",

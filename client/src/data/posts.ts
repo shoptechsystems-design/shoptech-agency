@@ -17,6 +17,7 @@ import { NEW_POSTS_A } from "./posts-new-a";
 import { NEW_POSTS_B } from "./posts-new-b";
 import { NEW_POSTS_C } from "./posts-new-c";
 import { NEW_POSTS_D } from "./posts-new-d";
+import { NEW_POSTS_E } from "./posts-new-e";
 
 const BASE_POSTS: Post[] = [
   {
@@ -410,7 +411,7 @@ const BASE_POSTS: Post[] = [
 
 const EXTRAS: Record<string, PostSection[]> = { ...EXTRA_A, ...EXTRA_B };
 
-export const POSTS: Post[] = [...NEW_POSTS_C, ...NEW_POSTS_D, ...NEW_POSTS_A, ...NEW_POSTS_B, ...TRENDING_POSTS, ...BASE_POSTS].map((p) => {
+export const POSTS: Post[] = [...NEW_POSTS_E, ...NEW_POSTS_C, ...NEW_POSTS_D, ...NEW_POSTS_A, ...NEW_POSTS_B, ...TRENDING_POSTS, ...BASE_POSTS].map((p) => {
   const sections = [...p.sections, ...(EXTRAS[p.slug] ?? [])];
   const words = JSON.stringify(sections).split(/\s+/).length;
   return { ...p, sections, readMins: Math.max(p.readMins, Math.round(words / 200)) };

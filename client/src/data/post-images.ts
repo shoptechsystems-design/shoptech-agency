@@ -2,6 +2,12 @@
 // optimised, self-hosted copies to public/blog/<slug>-{400,800,1280}.webp (+ -og.jpg for social sharing), so pages
 // never wait on a third-party image server.
 const IMAGES: Record<string, { id: string; alt: string }> = {
+  "technical-debt-explained-for-business-owners": { id: "1457305237443-44c3d5a30b89", alt: "Two monitors showing source code on a developer desk" },
+  "software-support-agreements-and-slas": { id: "1553877522-43269d4ea984", alt: "Colleagues discussing a project around laptops" },
+  "sql-vs-nosql-choosing-a-database": { id: "1550751827-4bd374c3f58b", alt: "Illuminated circuit diagram suggesting structured data" },
+  "webhooks-explained-reliable-integrations": { id: "1451187580459-43490279c0fa", alt: "City lights seen from space, linked like a network" },
+  "role-based-access-control-for-business-software": { id: "1522071820081-009f0129c71c", alt: "Team members working on laptops at a shared table" },
+  "user-acceptance-testing-checklist-before-launch": { id: "1531482615713-2afd69097998", alt: "Two people checking software together on a laptop" },
   "model-context-protocol-mcp-explained-for-business": { id: "1518770660439-4636190af475", alt: "Close-up of a circuit board with many connected components" },
   "rag-retrieval-augmented-generation-for-business-documents": { id: "1434626881859-194d67b2b86f", alt: "Hands reviewing printed charts and documents next to a tablet" },
   "how-to-control-llm-and-ai-api-costs": { id: "1504639725590-34d0984388bd", alt: "Developer monitors showing code and data panels" },
