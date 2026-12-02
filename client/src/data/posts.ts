@@ -18,6 +18,8 @@ import { NEW_POSTS_B } from "./posts-new-b";
 import { NEW_POSTS_C } from "./posts-new-c";
 import { NEW_POSTS_D } from "./posts-new-d";
 import { NEW_POSTS_E } from "./posts-new-e";
+import { DEPTH_A } from "./posts-depth-a";
+import { DEPTH_B } from "./posts-depth-b";
 
 const BASE_POSTS: Post[] = [
   {
@@ -411,8 +413,22 @@ const BASE_POSTS: Post[] = [
 
 const EXTRAS: Record<string, PostSection[]> = { ...EXTRA_A, ...EXTRA_B };
 
+const DEPTH: Record<string, PostSection[]> = { ...DEPTH_A, ...DEPTH_B };
+
+/** Places added depth before the FAQ, and always ends an article with FAQ then key takeaways. */
+function arrange(base: PostSection[], depth: PostSection[]): PostSection[] {
+  const isFaq = (x: PostSection) => x.h === "Frequently asked questions";
+  const isTakeaways = (x: PostSection) => x.h === "Key takeaways";
+  return [
+    ...base.filter((x) => !isFaq(x) && !isTakeaways(x)),
+    ...depth,
+    ...base.filter(isFaq),
+    ...base.filter(isTakeaways),
+  ];
+}
+
 export const POSTS: Post[] = [...NEW_POSTS_E, ...NEW_POSTS_C, ...NEW_POSTS_D, ...NEW_POSTS_A, ...NEW_POSTS_B, ...TRENDING_POSTS, ...BASE_POSTS].map((p) => {
-  const sections = [...p.sections, ...(EXTRAS[p.slug] ?? [])];
+  const sections = arrange([...p.sections, ...(EXTRAS[p.slug] ?? [])], DEPTH[p.slug] ?? []);
   const words = JSON.stringify(sections).split(/\s+/).length;
   return { ...p, sections, readMins: Math.max(p.readMins, Math.round(words / 200)) };
 });

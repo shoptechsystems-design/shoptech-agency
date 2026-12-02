@@ -237,7 +237,7 @@
     "description": "Most businesses run on several disconnected tools. APIs let them share data automatically. Learn what an API is, why API-first matters, and how to plan integrations.",
     "date": "2026-11-06",
     "category": "Software Development",
-    "readMins": 6
+    "readMins": 7
   },
   {
     "slug": "data-privacy-for-web-and-mobile-apps-what-to-get-right",
@@ -261,7 +261,7 @@
     "description": "Passwords are the weakest part of most apps. Passkeys offer phishing-resistant, easier sign-in. Here is how they work and how to roll them out.",
     "date": "2026-11-03",
     "category": "Security",
-    "readMins": 6
+    "readMins": 7
   },
   {
     "slug": "how-much-does-custom-business-software-cost",
@@ -269,7 +269,7 @@
     "description": "What drives the price of custom software, how to scope a project, and how to avoid overspending on features you do not need.",
     "date": "2026-10-28",
     "category": "Software Development",
-    "readMins": 5
+    "readMins": 7
   },
   {
     "slug": "erp-vs-spreadsheets-when-to-switch",
@@ -277,7 +277,7 @@
     "description": "Spreadsheets are great until they are not. Here are the signs your business has outgrown them and what an ERP system actually changes.",
     "date": "2026-10-26",
     "category": "ERP & Management",
-    "readMins": 5
+    "readMins": 7
   },
   {
     "slug": "how-to-choose-a-software-development-agency",
@@ -285,7 +285,7 @@
     "description": "A practical checklist for evaluating agencies: portfolio, communication, process, ownership of code and post-launch support.",
     "date": "2026-10-24",
     "category": "Software Development",
-    "readMins": 5
+    "readMins": 7
   },
   {
     "slug": "why-small-businesses-need-a-crm",
@@ -293,7 +293,7 @@
     "description": "A CRM is not just for big sales teams. Learn how even a small business uses one to win more customers and never lose a lead.",
     "date": "2026-10-22",
     "category": "Business Growth",
-    "readMins": 4
+    "readMins": 7
   },
   {
     "slug": "shopify-vs-custom-ecommerce",
@@ -301,7 +301,7 @@
     "description": "Should you launch on Shopify or build a custom store? A balanced look at cost, flexibility, speed and scalability.",
     "date": "2026-10-20",
     "category": "E-commerce",
-    "readMins": 5
+    "readMins": 7
   },
   {
     "slug": "web-app-vs-mobile-app",
@@ -309,7 +309,7 @@
     "description": "A simple framework for deciding between a web app and a mobile app for your product, based on users, features and budget.",
     "date": "2026-10-18",
     "category": "Mobile Apps",
-    "readMins": 4
+    "readMins": 7
   },
   {
     "slug": "how-ai-automation-saves-small-business-time",
@@ -317,7 +317,7 @@
     "description": "Practical, low-risk ways to use AI and automation for support, data entry, reporting and follow-ups without replacing your team.",
     "date": "2026-10-16",
     "category": "AI & Automation",
-    "readMins": 5
+    "readMins": 7
   },
   {
     "slug": "fleet-dispatch-software-guide",
@@ -325,7 +325,7 @@
     "description": "What dispatch software does, the features that matter, and how it helps logistics companies cut delays and manage drivers.",
     "date": "2026-10-14",
     "category": "Logistics & Fleet",
-    "readMins": 5
+    "readMins": 7
   },
   {
     "slug": "school-management-system-features",
@@ -333,7 +333,7 @@
     "description": "From admissions and attendance to fees and report cards: the features every school ERP should include.",
     "date": "2026-10-12",
     "category": "Education Software",
-    "readMins": 4
+    "readMins": 7
   },
   {
     "slug": "website-speed-and-seo-basics",
@@ -341,6 +341,6 @@
     "description": "Simple, non-technical steps to make your website faster and easier for customers and search engines to find.",
     "date": "2026-10-10",
     "category": "Web Performance",
-    "readMins": 5
+    "readMins": 7
   }
 ]
