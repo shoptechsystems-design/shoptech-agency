@@ -1,5 +1,53 @@
 [
   {
+    "slug": "generative-engine-optimization-ai-search",
+    "title": "Generative Engine Optimization: Getting Found in AI Search",
+    "description": "Learn how to make your content easy for AI search and assistants to find, understand and cite, using SEO basics plus a few practical new habits.",
+    "date": "2026-12-08",
+    "category": "Web Design & SEO",
+    "readMins": 9
+  },
+  {
+    "slug": "deepfake-voice-clone-scams-protect-your-business",
+    "title": "Deepfake and Voice-Clone Scams: Protecting Your Business",
+    "description": "Protect your business from deepfake and cloned-voice scams with simple verification habits, payment controls and staff drills that work in practice.",
+    "date": "2026-12-08",
+    "category": "Security",
+    "readMins": 8
+  },
+  {
+    "slug": "small-language-models-on-device-ai-for-business",
+    "title": "Small Language Models and On-Device AI for Business",
+    "description": "Find out when a small language model running on your own devices beats a large cloud model, and how to choose, test and combine them sensibly.",
+    "date": "2026-12-08",
+    "category": "AI & Automation",
+    "readMins": 8
+  },
+  {
+    "slug": "zero-trust-security-for-small-businesses",
+    "title": "Zero Trust Security Explained for Small Businesses",
+    "description": "Understand zero trust in plain language and apply its core ideas in a small business, step by step, without buying an expensive platform.",
+    "date": "2026-12-08",
+    "category": "Security",
+    "readMins": 8
+  },
+  {
+    "slug": "how-to-test-an-ai-feature-before-launch",
+    "title": "How to Test an AI Feature Before Launch",
+    "description": "Ship AI features with confidence by defining quality, building a realistic test set and checking accuracy, safety and failure handling before launch.",
+    "date": "2026-12-08",
+    "category": "AI & Automation",
+    "readMins": 8
+  },
+  {
+    "slug": "data-residency-and-sovereign-cloud-explained",
+    "title": "Data Residency and Sovereign Cloud Explained",
+    "description": "Understand data residency, sovereignty and localization, and learn the practical questions to ask before choosing where your cloud data lives.",
+    "date": "2026-12-08",
+    "category": "Cloud & DevOps",
+    "readMins": 8
+  },
+  {
     "slug": "technical-debt-explained-for-business-owners",
     "title": "Technical Debt Explained for Business Owners",
     "description": "What technical debt is, why it builds up, how to spot it from outside the code, and how to decide which parts to pay down, defer or leave alone.",

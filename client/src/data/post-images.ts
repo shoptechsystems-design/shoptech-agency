@@ -2,6 +2,12 @@
 // optimised, self-hosted copies to public/blog/<slug>-{400,800,1280}.webp (+ -og.jpg for social sharing), so pages
 // never wait on a third-party image server.
 const IMAGES: Record<string, { id: string; alt: string }> = {
+  "generative-engine-optimization-ai-search": { id: "1563986768494-4dee2763ff3f", alt: "Person browsing on a laptop and a phone at the same time" },
+  "deepfake-voice-clone-scams-protect-your-business": { id: "1544256718-3bcf237f3974", alt: "Person in a mask at a computer in a dark office, suggesting online fraud" },
+  "small-language-models-on-device-ai-for-business": { id: "1550041473-d296a3a8a18a", alt: "Hands working on the circuit board inside a smartphone" },
+  "zero-trust-security-for-small-businesses": { id: "1614064548237-096f735f344f", alt: "Padlock on a laptop keyboard surrounded by light trails" },
+  "how-to-test-an-ai-feature-before-launch": { id: "1620712943543-bcc4688e7485", alt: "Small humanoid robot sitting on a bench reading a tablet" },
+  "data-residency-and-sovereign-cloud-explained": { id: "1573164713988-8665fc963095", alt: "Engineer holding a laptop beside server racks in a data center" },
   "technical-debt-explained-for-business-owners": { id: "1457305237443-44c3d5a30b89", alt: "Two monitors showing source code on a developer desk" },
   "software-support-agreements-and-slas": { id: "1553877522-43269d4ea984", alt: "Colleagues discussing a project around laptops" },
   "sql-vs-nosql-choosing-a-database": { id: "1550751827-4bd374c3f58b", alt: "Illuminated circuit diagram suggesting structured data" },
