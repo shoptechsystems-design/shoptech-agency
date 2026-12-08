@@ -2,6 +2,12 @@
 // optimised, self-hosted copies to public/blog/<slug>-{400,800,1280}.webp (+ -og.jpg for social sharing), so pages
 // never wait on a third-party image server.
 const IMAGES: Record<string, { id: string; alt: string }> = {
+  "react-vs-nextjs-for-business-websites": { id: "1607799279861-4dd421887fb3", alt: "Code editor glowing on a laptop screen" },
+  "website-maintenance-checklist": { id: "1580894894513-541e068a3e2b", alt: "Developer desk with several monitors showing code" },
+  "website-migration-without-losing-seo": { id: "1597733336794-12d05021d510", alt: "Bright fiber optic strands suggesting data moving to a new place" },
+  "local-seo-for-service-businesses": { id: "1559526324-4b87b5e36e44", alt: "Small business owner reviewing a website on a laptop at a cafe table" },
+  "headless-cms-vs-wordpress": { id: "1517694712202-14dd9538aa97", alt: "Laptop showing code on a desk beside a plant and a yellow mug" },
+  "checkout-optimization-reduce-cart-abandonment": { id: "1563013544-824ae1b704d3", alt: "Person holding a bank card while paying on a laptop" },
   "generative-engine-optimization-ai-search": { id: "1563986768494-4dee2763ff3f", alt: "Person browsing on a laptop and a phone at the same time" },
   "deepfake-voice-clone-scams-protect-your-business": { id: "1544256718-3bcf237f3974", alt: "Person in a mask at a computer in a dark office, suggesting online fraud" },
   "small-language-models-on-device-ai-for-business": { id: "1550041473-d296a3a8a18a", alt: "Hands working on the circuit board inside a smartphone" },

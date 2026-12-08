@@ -1,5 +1,53 @@
 [
   {
+    "slug": "react-vs-nextjs-for-business-websites",
+    "title": "React vs Next.js: Which Is Right for Your Business Website?",
+    "description": "React vs Next.js explained in plain terms: what each one does, how the choice affects SEO, speed and hosting, and how to pick the right fit for your site.",
+    "date": "2026-12-09",
+    "category": "Software Development",
+    "readMins": 8
+  },
+  {
+    "slug": "website-maintenance-checklist",
+    "title": "Website Maintenance Checklist for Small Businesses",
+    "description": "A practical website maintenance checklist for small businesses: weekly, monthly and yearly tasks that keep your site secure, fast and bringing in leads.",
+    "date": "2026-12-09",
+    "category": "Web Design & SEO",
+    "readMins": 8
+  },
+  {
+    "slug": "website-migration-without-losing-seo",
+    "title": "How to Migrate a Website Without Losing SEO",
+    "description": "Learn how to migrate a website without losing SEO: plan redirects, protect your best pages and monitor search results so rankings recover quickly.",
+    "date": "2026-12-09",
+    "category": "Web Design & SEO",
+    "readMins": 8
+  },
+  {
+    "slug": "local-seo-for-service-businesses",
+    "title": "Local SEO for Service Businesses: A Practical Guide",
+    "description": "A practical guide to local SEO for service businesses: set up Google Business Profile, earn genuine reviews and build pages that win more local customers.",
+    "date": "2026-12-09",
+    "category": "Web Design & SEO",
+    "readMins": 8
+  },
+  {
+    "slug": "headless-cms-vs-wordpress",
+    "title": "Headless CMS vs WordPress: Which Should Your Business Use?",
+    "description": "Headless CMS vs WordPress compared in plain language: costs of ownership, flexibility, editing and security, so you can choose the right fit for your site.",
+    "date": "2026-12-09",
+    "category": "Software Development",
+    "readMins": 8
+  },
+  {
+    "slug": "checkout-optimization-reduce-cart-abandonment",
+    "title": "Checkout Optimization: How to Reduce Cart Abandonment",
+    "description": "Checkout optimization made practical: show costs early, offer guest checkout, simplify forms and build trust to reduce cart abandonment and recover sales.",
+    "date": "2026-12-09",
+    "category": "Web Design & SEO",
+    "readMins": 8
+  },
+  {
     "slug": "generative-engine-optimization-ai-search",
     "title": "Generative Engine Optimization: Getting Found in AI Search",
     "description": "Learn how to make your content easy for AI search and assistants to find, understand and cite, using SEO basics plus a few practical new habits.",

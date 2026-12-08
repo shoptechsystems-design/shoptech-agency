@@ -19,6 +19,7 @@ import { NEW_POSTS_C } from "./posts-new-c";
 import { NEW_POSTS_D } from "./posts-new-d";
 import { NEW_POSTS_E } from "./posts-new-e";
 import { NEW_POSTS_F } from "./posts-new-f";
+import { NEW_POSTS_G } from "./posts-new-g";
 import { DEPTH_A } from "./posts-depth-a";
 import { DEPTH_B } from "./posts-depth-b";
 
@@ -428,7 +429,7 @@ function arrange(base: PostSection[], depth: PostSection[]): PostSection[] {
   ];
 }
 
-export const POSTS: Post[] = [...NEW_POSTS_F, ...NEW_POSTS_E, ...NEW_POSTS_C, ...NEW_POSTS_D, ...NEW_POSTS_A, ...NEW_POSTS_B, ...TRENDING_POSTS, ...BASE_POSTS].map((p) => {
+export const POSTS: Post[] = [...NEW_POSTS_G, ...NEW_POSTS_F, ...NEW_POSTS_E, ...NEW_POSTS_C, ...NEW_POSTS_D, ...NEW_POSTS_A, ...NEW_POSTS_B, ...TRENDING_POSTS, ...BASE_POSTS].map((p) => {
   const sections = arrange([...p.sections, ...(EXTRAS[p.slug] ?? [])], DEPTH[p.slug] ?? []);
   const words = JSON.stringify(sections).split(/\s+/).length;
   return { ...p, sections, readMins: Math.max(p.readMins, Math.round(words / 200)) };
