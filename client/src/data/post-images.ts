@@ -2,6 +2,12 @@
 // optimised, self-hosted copies to public/blog/<slug>-{400,800,1280}.webp (+ -og.jpg for social sharing), so pages
 // never wait on a third-party image server.
 const IMAGES: Record<string, { id: string; alt: string }> = {
+  "how-to-choose-an-ai-chatbot-for-your-website": { id: "1591696331111-ef9586a5b17a", alt: "Typewriter page reading Artificial Intelligence" },
+  "vector-databases-explained-for-business": { id: "1655720828018-edd2daec9349", alt: "Network of glass spheres linked by thin lines, like connected data points" },
+  "serverless-vs-kubernetes-for-small-teams": { id: "1484417894907-623942c8ee29", alt: "Laptop with code on a dark desk beside notebooks" },
+  "api-security-checklist-for-business-apps": { id: "1510511459019-5dda7724fd87", alt: "Laptop displaying streams of green code in the dark" },
+  "qr-code-phishing-quishing-protect-your-business": { id: "1556656793-08538906a9f8", alt: "Several smartphones laid out on a desk" },
+  "website-cookie-consent-guide": { id: "1516321318423-f06f85e504b3", alt: "Two people pointing at a web page on a laptop" },
   "react-vs-nextjs-for-business-websites": { id: "1607799279861-4dd421887fb3", alt: "Code editor glowing on a laptop screen" },
   "website-maintenance-checklist": { id: "1580894894513-541e068a3e2b", alt: "Developer desk with several monitors showing code" },
   "website-migration-without-losing-seo": { id: "1597733336794-12d05021d510", alt: "Bright fiber optic strands suggesting data moving to a new place" },

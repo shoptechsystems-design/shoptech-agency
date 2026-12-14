@@ -1,5 +1,53 @@
 [
   {
+    "slug": "how-to-choose-an-ai-chatbot-for-your-website",
+    "title": "How to Choose an AI Chatbot for Your Business Website",
+    "description": "How to choose an AI chatbot for your business website: decide its job, check answer quality, human handoff, data handling and total effort.",
+    "date": "2026-12-14",
+    "category": "AI & Automation",
+    "readMins": 8
+  },
+  {
+    "slug": "vector-databases-explained-for-business",
+    "title": "Vector Databases Explained for Business Owners",
+    "description": "Vector databases explained for business owners: how they search by meaning, where they help, when you do not need one and what to ask first.",
+    "date": "2026-12-14",
+    "category": "AI & Automation",
+    "readMins": 8
+  },
+  {
+    "slug": "serverless-vs-kubernetes-for-small-teams",
+    "title": "Serverless vs Kubernetes: What Should a Small Team Use?",
+    "description": "Serverless vs Kubernetes for a small team: how they differ in operations, cost behavior and limits, and how to choose without overbuilding.",
+    "date": "2026-12-14",
+    "category": "Cloud & DevOps",
+    "readMins": 8
+  },
+  {
+    "slug": "api-security-checklist-for-business-apps",
+    "title": "API Security Checklist for Business Applications",
+    "description": "An API security checklist for business applications covering authentication, authorization, input validation, rate limits and monitoring.",
+    "date": "2026-12-14",
+    "category": "Security",
+    "readMins": 8
+  },
+  {
+    "slug": "qr-code-phishing-quishing-protect-your-business",
+    "title": "QR Code Phishing (Quishing): How to Protect Your Business",
+    "description": "QR code phishing (quishing) hides bad links in scannable codes. Learn how it works, how to protect your business and what to do after a scan.",
+    "date": "2026-12-14",
+    "category": "Security",
+    "readMins": 8
+  },
+  {
+    "slug": "website-cookie-consent-guide",
+    "title": "Website Cookie Consent: A Practical Guide for Businesses",
+    "description": "A practical website cookie consent guide: when you need consent, how to build a fair banner, block scripts until a choice and keep records.",
+    "date": "2026-12-14",
+    "category": "Web Design & SEO",
+    "readMins": 8
+  },
+  {
     "slug": "react-vs-nextjs-for-business-websites",
     "title": "React vs Next.js: Which Is Right for Your Business Website?",
     "description": "React vs Next.js explained in plain terms: what each one does, how the choice affects SEO, speed and hosting, and how to pick the right fit for your site.",
