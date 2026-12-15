@@ -47,6 +47,7 @@ function chunkFilesFor(key) {
 function pageChunkKey(route) {
   if (route === "/") return "src/pages/Home.tsx";
   if (route === "/blog" || route.startsWith("/blog/")) return "src/pages/Blog.tsx";
+  if (route === "/work" || route.startsWith("/work/")) return "src/pages/CaseStudy.tsx";
   if (/^\/apps\/[^/]+\/(privacy|terms|delete-account)$/.test(route)) return "src/pages/PenvitaLegal.tsx";
   if (route.startsWith("/apps/")) return "src/pages/AppDetail.tsx";
   if (["/about", "/contact", "/privacy", "/terms"].includes(route)) return "src/pages/Info.tsx";
@@ -162,10 +163,10 @@ for (const r of routes) {
 
 // sitemap generated from the same route list
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  routes.map((r) => `  <url>\n    <loc>${SITE}${r.path === "/" ? "/" : r.path}</loc>\n${r.lastmod ? `    <lastmod>${r.lastmod}</lastmod>\n` : ""}    <changefreq>${r.changefreq}</changefreq>\n    <priority>${r.priority.toFixed(1)}</priority>\n  </url>`).join("\n") +
+  routes.filter((r) => !r.noindex).map((r) => `  <url>\n    <loc>${SITE}${r.path === "/" ? "/" : r.path}</loc>\n${r.lastmod ? `    <lastmod>${r.lastmod}</lastmod>\n` : ""}    <changefreq>${r.changefreq}</changefreq>\n    <priority>${r.priority.toFixed(1)}</priority>\n  </url>`).join("\n") +
   `\n</urlset>\n`;
 write(path.join(dist, "sitemap.xml"), sitemap);
-console.log("sitemap.xml:", routes.length, "urls");
+console.log("sitemap.xml:", routes.filter((r) => !r.noindex).length, "urls;", routes.filter((r) => r.noindex).length, "pages kept out of the index");
 
 // cleanup build-only files
 fs.rmSync(path.join(dist, ".vite"), { recursive: true, force: true });

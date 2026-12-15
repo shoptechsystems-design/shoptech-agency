@@ -4,7 +4,8 @@ import { useRoute } from "wouter";
 import SiteLayout from "@/components/SiteLayout";
 import { usePageMeta, blogPostingLd, breadcrumbLd, DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { postImage, postOgImage } from "@/data/post-images";
-import { POSTS, formatDate, getPost, loadPostSections, seoTitle } from "@/data/blog";
+import { AUTHOR } from "@/data/author";
+import { LISTED_POSTS, formatDate, getPost, loadPostSections, seoTitle } from "@/data/blog";
 import NotFound from "./NotFound";
 import { Eyebrow } from "@/components/brand";
 import { PostCover } from "@/components/PostCover";
@@ -12,7 +13,7 @@ import { PostCover } from "@/components/PostCover";
 const CARD_SIZES = "(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw";
 
 export function BlogIndex() {
-  const firstCover = POSTS[0] ? postImage(POSTS[0].slug) : null;
+  const firstCover = LISTED_POSTS[0] ? postImage(LISTED_POSTS[0].slug) : null;
   usePageMeta(
     "Blog | ShopTech Systems",
     "Practical guides on custom software, ERP, e-commerce, mobile apps and automation for growing businesses.",
@@ -31,7 +32,7 @@ export function BlogIndex() {
         </p>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {POSTS.map((p, i) => (
+          {LISTED_POSTS.map((p, i) => (
             <a
               key={p.slug}
               href={`/blog/${p.slug}`}
@@ -67,7 +68,9 @@ export function BlogPost() {
   usePageMeta(
     post ? seoTitle(post) : "Not found | ShopTech Systems",
     post ? post.description : "",
-    post
+    post?.noindex
+      ? { noindex: true }
+      : post
       ? {
           type: "article",
           published: post.date,
@@ -77,7 +80,7 @@ export function BlogPost() {
           imageAlt: heroImg?.alt,
           preload: heroImg ? { src: heroImg.src, srcSet: heroImg.srcSet, sizes: HERO_SIZES } : undefined,
           jsonLd: [
-            blogPostingLd({ ...post, image: ogImg }),
+            blogPostingLd({ ...post, image: ogImg, author: AUTHOR }),
             breadcrumbLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }]),
           ],
         }
@@ -87,7 +90,7 @@ export function BlogPost() {
   if (!post) return <NotFound />;
   const sections = use(loadPostSections(post.slug));
 
-  const related = POSTS.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const related = LISTED_POSTS.filter((p) => p.slug !== post.slug).slice(0, 3);
 
   return (
     <SiteLayout>
@@ -101,7 +104,7 @@ export function BlogPost() {
           <h1 className="mt-3 text-3xl font-semibold leading-tight tracking-tight text-slate-900 text-balance sm:text-5xl">{post.title}</h1>
           <p className="mt-4 text-base text-slate-600 sm:text-lg">{post.description}</p>
           <p className="mt-4 flex items-center gap-2 text-xs text-slate-500">
-            <Clock className="h-3.5 w-3.5" /> {formatDate(post.date)} · {post.readMins} min read · ShopTech Systems
+            <Clock className="h-3.5 w-3.5" /> {formatDate(post.date)} · {post.readMins} min read · {AUTHOR ? `By ${AUTHOR.name}` : "ShopTech Systems"}
           </p>
         </header>
 
@@ -129,6 +132,19 @@ export function BlogPost() {
           </div>
 
           <aside className="space-y-6 lg:col-span-4">
+            {AUTHOR && (
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
+                <p className="font-mono text-[11px] uppercase tracking-wider text-teal-700">About the author</p>
+                <h2 className="mt-2 text-base font-semibold text-slate-900">{AUTHOR.name}</h2>
+                <p className="text-sm text-slate-600">{AUTHOR.role}</p>
+                <p className="mt-3 text-sm leading-6 text-slate-600">{AUTHOR.bio}</p>
+                {AUTHOR.url && (
+                  <a href={AUTHOR.url} target="_blank" rel="noopener noreferrer me" className="mt-3 inline-block text-sm font-semibold text-teal-700 hover:text-teal-800">
+                    View profile
+                  </a>
+                )}
+              </div>
+            )}
             <div className="rounded-xl border border-slate-200 bg-slate-50 p-6 lg:sticky lg:top-28">
               <h2 className="text-lg font-semibold text-slate-900">Have a project in mind?</h2>
               <p className="mt-2 text-sm text-slate-600">ShopTech Systems builds web platforms, mobile apps and business software.</p>

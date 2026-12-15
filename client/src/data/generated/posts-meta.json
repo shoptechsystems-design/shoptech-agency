@@ -5,7 +5,8 @@
     "description": "How to choose an AI chatbot for your business website: decide its job, check answer quality, human handoff, data handling and total effort.",
     "date": "2026-12-14",
     "category": "AI & Automation",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "vector-databases-explained-for-business",
@@ -13,7 +14,8 @@
     "description": "Vector databases explained for business owners: how they search by meaning, where they help, when you do not need one and what to ask first.",
     "date": "2026-12-14",
     "category": "AI & Automation",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "serverless-vs-kubernetes-for-small-teams",
@@ -21,7 +23,8 @@
     "description": "Serverless vs Kubernetes for a small team: how they differ in operations, cost behavior and limits, and how to choose without overbuilding.",
     "date": "2026-12-14",
     "category": "Cloud & DevOps",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "api-security-checklist-for-business-apps",
@@ -29,7 +32,8 @@
     "description": "An API security checklist for business applications covering authentication, authorization, input validation, rate limits and monitoring.",
     "date": "2026-12-14",
     "category": "Security",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "qr-code-phishing-quishing-protect-your-business",
@@ -37,7 +41,8 @@
     "description": "QR code phishing (quishing) hides bad links in scannable codes. Learn how it works, how to protect your business and what to do after a scan.",
     "date": "2026-12-14",
     "category": "Security",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "website-cookie-consent-guide",
@@ -45,7 +50,8 @@
     "description": "A practical website cookie consent guide: when you need consent, how to build a fair banner, block scripts until a choice and keep records.",
     "date": "2026-12-14",
     "category": "Web Design & SEO",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "react-vs-nextjs-for-business-websites",
@@ -53,7 +59,8 @@
     "description": "React vs Next.js explained in plain terms: what each one does, how the choice affects SEO, speed and hosting, and how to pick the right fit for your site.",
     "date": "2026-12-09",
     "category": "Software Development",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "website-maintenance-checklist",
@@ -69,7 +76,8 @@
     "description": "Learn how to migrate a website without losing SEO: plan redirects, protect your best pages and monitor search results so rankings recover quickly.",
     "date": "2026-12-09",
     "category": "Web Design & SEO",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "local-seo-for-service-businesses",
@@ -85,7 +93,8 @@
     "description": "Headless CMS vs WordPress compared in plain language: costs of ownership, flexibility, editing and security, so you can choose the right fit for your site.",
     "date": "2026-12-09",
     "category": "Software Development",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "checkout-optimization-reduce-cart-abandonment",
@@ -93,7 +102,8 @@
     "description": "Checkout optimization made practical: show costs early, offer guest checkout, simplify forms and build trust to reduce cart abandonment and recover sales.",
     "date": "2026-12-09",
     "category": "Web Design & SEO",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "generative-engine-optimization-ai-search",
@@ -101,7 +111,8 @@
     "description": "Learn how to make your content easy for AI search and assistants to find, understand and cite, using SEO basics plus a few practical new habits.",
     "date": "2026-12-08",
     "category": "Web Design & SEO",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "deepfake-voice-clone-scams-protect-your-business",
@@ -109,7 +120,8 @@
     "description": "Protect your business from deepfake and cloned-voice scams with simple verification habits, payment controls and staff drills that work in practice.",
     "date": "2026-12-08",
     "category": "Security",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "small-language-models-on-device-ai-for-business",
@@ -117,7 +129,8 @@
     "description": "Find out when a small language model running on your own devices beats a large cloud model, and how to choose, test and combine them sensibly.",
     "date": "2026-12-08",
     "category": "AI & Automation",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "zero-trust-security-for-small-businesses",
@@ -125,7 +138,8 @@
     "description": "Understand zero trust in plain language and apply its core ideas in a small business, step by step, without buying an expensive platform.",
     "date": "2026-12-08",
     "category": "Security",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "how-to-test-an-ai-feature-before-launch",
@@ -133,7 +147,8 @@
     "description": "Ship AI features with confidence by defining quality, building a realistic test set and checking accuracy, safety and failure handling before launch.",
     "date": "2026-12-08",
     "category": "AI & Automation",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "data-residency-and-sovereign-cloud-explained",
@@ -141,7 +156,8 @@
     "description": "Understand data residency, sovereignty and localization, and learn the practical questions to ask before choosing where your cloud data lives.",
     "date": "2026-12-08",
     "category": "Cloud & DevOps",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "technical-debt-explained-for-business-owners",
@@ -165,7 +181,8 @@
     "description": "A plain-English comparison of SQL and NoSQL databases, with decision criteria, a worked example and the questions to ask your developers.",
     "date": "2026-12-02",
     "category": "Software Development",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "webhooks-explained-reliable-integrations",
@@ -173,7 +190,8 @@
     "description": "How webhooks work, why messages go missing or arrive twice, and the safeguards that keep payments, orders and records in step between systems.",
     "date": "2026-12-02",
     "category": "Software Development",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "role-based-access-control-for-business-software",
@@ -181,7 +199,8 @@
     "description": "How to design roles and permissions that match real jobs, apply least privilege, handle exceptions and review access before it becomes a risk.",
     "date": "2026-12-02",
     "category": "Security",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "user-acceptance-testing-checklist-before-launch",
@@ -197,7 +216,8 @@
     "description": "What the Model Context Protocol is, how it connects AI assistants to your tools and data, and how to adopt it safely without handing over the keys.",
     "date": "2026-12-02",
     "category": "AI & Automation",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "rag-retrieval-augmented-generation-for-business-documents",
@@ -205,7 +225,8 @@
     "description": "How retrieval-augmented generation lets an AI answer from your own documents with sources, and how to build one that is accurate and respects permissions.",
     "date": "2026-12-01",
     "category": "AI & Automation",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "how-to-control-llm-and-ai-api-costs",
@@ -213,7 +234,8 @@
     "description": "Why AI features get expensive as usage grows, and the practical steps to measure, trim and cap LLM API spending without hurting answer quality.",
     "date": "2026-11-30",
     "category": "AI & Automation",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "ai-use-policy-for-small-business-teams",
@@ -221,7 +243,8 @@
     "description": "A practical guide to writing a simple AI use policy: approved tools, data rules, human review, disclosure and incident reporting, with a template.",
     "date": "2026-11-29",
     "category": "Business Strategy",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "non-human-identities-service-accounts-and-ai-agents",
@@ -229,7 +252,8 @@
     "description": "Service accounts, API keys, bots and AI agents are identities too. Learn how to inventory, limit and rotate their credentials before they leak.",
     "date": "2026-11-28",
     "category": "Security",
-    "readMins": 11
+    "readMins": 11,
+    "noindex": true
   },
   {
     "slug": "software-supply-chain-security-and-sboms-for-small-teams",
@@ -237,7 +261,8 @@
     "description": "Your app is mostly other people's code. Learn how to track dependencies, scan for risks and use an SBOM without a dedicated security team.",
     "date": "2026-11-27",
     "category": "Security",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "post-quantum-cryptography-what-small-businesses-should-do",
@@ -245,7 +270,8 @@
     "description": "Quantum computers may one day break today's public-key encryption. Learn what is changing, what is already happening and what to do now.",
     "date": "2026-11-26",
     "category": "Security",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "eu-ai-act-guide-for-small-businesses-using-ai",
@@ -253,7 +279,8 @@
     "description": "What the EU AI Act means if you build or use AI tools: risk levels, transparency duties, shifting deadlines and a simple compliance checklist.",
     "date": "2026-11-25",
     "category": "Business Strategy",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "what-to-include-in-a-software-requirements-document",
@@ -285,7 +312,8 @@
     "description": "Understand LCP, INP and CLS, what good scores look like, how to measure them with free tools and how to fix the most common causes of slow pages.",
     "date": "2026-11-21",
     "category": "Web Design & SEO",
-    "readMins": 9
+    "readMins": 9,
+    "noindex": true
   },
   {
     "slug": "progressive-web-apps-vs-native-apps",
@@ -317,7 +345,8 @@
     "description": "What prompt injection is, why it threatens chatbots and AI agents, and the practical controls that limit the damage: least privilege and human approval.",
     "date": "2026-11-17",
     "category": "Security",
-    "readMins": 8
+    "readMins": 8,
+    "noindex": true
   },
   {
     "slug": "offline-first-mobile-apps-for-retail-and-field-teams",
@@ -341,7 +370,8 @@
     "description": "AI agents do more than answer questions: they carry out multi-step tasks. Here is what that means for a small business, which tasks suit agents, and how to pilot one safely.",
     "date": "2026-11-11",
     "category": "AI & Automation",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "vibe-coding-and-ai-coding-assistants-risks-for-business",
@@ -349,7 +379,8 @@
     "description": "AI tools can now generate working code from plain-English prompts. Learn where this speeds projects up, where it creates hidden risk, and how to use it responsibly.",
     "date": "2026-11-10",
     "category": "Software Development",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "small-business-cybersecurity-checklist",
@@ -365,7 +396,8 @@
     "description": "Cloud bills have a way of growing quietly. Learn the common causes of waste and a simple FinOps routine that keeps hosting costs predictable.",
     "date": "2026-11-08",
     "category": "Cloud & DevOps",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "low-code-vs-custom-software-which-is-right-for-you",
@@ -381,7 +413,8 @@
     "description": "Most businesses run on several disconnected tools. APIs let them share data automatically. Learn what an API is, why API-first matters, and how to plan integrations.",
     "date": "2026-11-06",
     "category": "Software Development",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "data-privacy-for-web-and-mobile-apps-what-to-get-right",
@@ -389,7 +422,8 @@
     "description": "Collecting user data brings legal and ethical duties. This guide covers data minimisation, consent, security, privacy policies and account deletion for apps.",
     "date": "2026-11-05",
     "category": "Security",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "devops-and-platform-engineering-for-small-teams",
@@ -397,7 +431,8 @@
     "description": "You do not need a large team to ship reliably. Learn the practical DevOps habits (version control, CI/CD, monitoring, infrastructure as code) that keep software stable.",
     "date": "2026-11-04",
     "category": "Cloud & DevOps",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "passkeys-and-passwordless-login-for-your-app",
@@ -405,7 +440,8 @@
     "description": "Passwords are the weakest part of most apps. Passkeys offer phishing-resistant, easier sign-in. Here is how they work and how to roll them out.",
     "date": "2026-11-03",
     "category": "Security",
-    "readMins": 7
+    "readMins": 7,
+    "noindex": true
   },
   {
     "slug": "how-much-does-custom-business-software-cost",

@@ -98,7 +98,7 @@ export const faqLd = (faqs: { q: string; a: string }[]) => ({
   })),
 });
 
-export const blogPostingLd = (p: { title: string; description: string; slug: string; date: string; image?: string; category: string }) => ({
+export const blogPostingLd = (p: { title: string; description: string; slug: string; date: string; image?: string; category: string; author?: { name: string; url?: string } | null }) => ({
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: p.title,
@@ -108,7 +108,9 @@ export const blogPostingLd = (p: { title: string; description: string; slug: str
   articleSection: p.category,
   image: p.image ? [p.image] : [DEFAULT_OG_IMAGE],
   mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${p.slug}` },
-  author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+  author: p.author
+    ? { "@type": "Person", name: p.author.name, ...(p.author.url ? { url: p.author.url } : {}) }
+    : { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
   publisher: { "@id": `${SITE_URL}/#organization` },
   inLanguage: "en",
 });

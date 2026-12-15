@@ -8,6 +8,8 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 const Home = lazy(() => import("./pages/Home"));
 const AppDetail = lazy(() => import("./pages/AppDetail"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const CaseStudyIndex = lazy(() => import("./pages/CaseStudy").then((m) => ({ default: m.CaseStudyIndex })));
+const CaseStudyPage = lazy(() => import("./pages/CaseStudy").then((m) => ({ default: m.CaseStudyPage })));
 const BlogIndex = lazy(() => import("./pages/Blog").then((m) => ({ default: m.BlogIndex })));
 const BlogPost = lazy(() => import("./pages/Blog").then((m) => ({ default: m.BlogPost })));
 const About = lazy(() => import("./pages/Info").then((m) => ({ default: m.About })));
@@ -26,6 +28,8 @@ function Router() {
       <Route path={"/apps/penvita/terms"} component={PenvitaTerms} />
       <Route path={"/apps/penvita/delete-account"} component={PenvitaDelete} />
       <Route path={"/apps/:id"} component={AppDetail} />
+      <Route path={"/work"} component={CaseStudyIndex} />
+      <Route path={"/work/:slug"} component={CaseStudyPage} />
       <Route path={"/blog"} component={BlogIndex} />
       <Route path={"/blog/:slug"} component={BlogPost} />
       <Route path={"/about"} component={About} />

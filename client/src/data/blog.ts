@@ -10,9 +10,13 @@ export type PostMeta = {
   date: string; // ISO
   category: string;
   readMins: number;
+  /** Not put forward to search engines: noindex, not in the sitemap, not in lists. */
+  noindex?: boolean;
 };
 
 export const POSTS: PostMeta[] = metaJson;
+/** Articles that appear in lists and the sitemap. */
+export const LISTED_POSTS: PostMeta[] = POSTS.filter((p) => !p.noindex);
 export const getPost = (slug: string) => POSTS.find((p) => p.slug === slug);
 
 export const formatDate = (iso: string) =>

@@ -15,7 +15,7 @@ import { SiteFooter } from "../components/SiteFooter";
 import { PostCover } from "../components/PostCover";
 import { Logo, Eyebrow, NAV_LINKS, WHATSAPP_LINK, WhatsAppIcon } from "../components/brand";
 import { usePageMeta, faqLd, DEFAULT_OG_IMAGE } from "../lib/seo";
-import { POSTS } from "../data/blog";
+import { LISTED_POSTS } from "../data/blog";
 
 /* ---------- Building Blocks ---------- */
 
@@ -353,6 +353,7 @@ export default function Home() {
             </h2>
             <p className="mt-4 text-base text-slate-600 sm:text-lg">
               Live sites we have delivered for clients appear first. The rest are concept builds: working prototypes we created to show what we can build for ERP, logistics, retail, AI voice systems and web apps.
+              {" "}<a href="/work" className="font-semibold text-teal-700 underline underline-offset-2 hover:text-teal-800">Read our case studies</a>.
             </p>
           </div>
 
@@ -724,7 +725,7 @@ export default function Home() {
             </a>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {POSTS.slice(0, 3).map((p) => (
+            {LISTED_POSTS.slice(0, 3).map((p) => (
               <a key={p.slug} href={`/blog/${p.slug}`} className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow hover:shadow-lg">
                 <PostCover slug={p.slug} />
                 <div className="flex flex-1 flex-col p-5">
