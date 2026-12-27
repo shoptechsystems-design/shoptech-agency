@@ -2,6 +2,12 @@
 // optimised, self-hosted copies to public/blog/<slug>-{400,800,1280}.webp (+ -og.jpg for social sharing), so pages
 // never wait on a third-party image server.
 const IMAGES: Record<string, { id: string; alt: string }> = {
+  "websockets-vs-server-sent-events-vs-polling": { id: "1520869562399-e772f042f422", alt: "Network cables plugged into a rack-mounted switch" },
+  "build-vs-buy-software-decision-framework": { id: "1600880292089-90a7e086ee0c", alt: "Hands joined together in a gesture of partnership" },
+  "admin-dashboard-features-and-best-practices": { id: "1542744094-3a31f272c490", alt: "Developer working across two monitors showing a dashboard interface" },
+  "backup-and-disaster-recovery-plan-for-business-apps": { id: "1597852074816-d933c7d2b988", alt: "Opened hard drive showing its platter and read head" },
+  "arabic-rtl-bilingual-website-design-guide": { id: "1509395176047-4a66953fd231", alt: "Smartphone showing a clean web page design held beside a drink" },
+  "spf-dkim-dmarc-email-authentication-explained": { id: "1596526131083-e8c633c948d2", alt: "Mail app icon with an unread notification badge" },
   "how-to-choose-an-ai-chatbot-for-your-website": { id: "1591696331111-ef9586a5b17a", alt: "Typewriter page reading Artificial Intelligence" },
   "vector-databases-explained-for-business": { id: "1655720828018-edd2daec9349", alt: "Network of glass spheres linked by thin lines, like connected data points" },
   "serverless-vs-kubernetes-for-small-teams": { id: "1484417894907-623942c8ee29", alt: "Laptop with code on a dark desk beside notebooks" },
